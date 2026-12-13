@@ -1,0 +1,33 @@
+{
+ "site": {
+  "statsArabOnly": true,
+  "title": "علمٌ يُقرأ، وأثرٌ يبقى",
+  "author": "مؤلفات الدكتور أمين بن عبدالله الشقاوي",
+  "subtitle": "مؤلفاته ومرئياته في مكان واحد، تُقرأ كاملةً بتقليب الصفحات كالكتاب المطبوع، من الجوال أو الحاسب.",
+  "brandTitle": "المكتبة الرقمية",
+  "brandSub": "مؤلفات د. أمين الشقاوي",
+  "libraryName": "مؤلفات د. أمين بن عبدالله الشقاوي",
+  "authorName": "د. أمين بن عبدالله الشقاوي",
+  "nameArt": "assets/name.svg",
+  "allowDownload": false,
+  "allowPageShare": true,
+  "counter": "",
+  "whatsapp": "",
+  "preparedDate": "2026-12-13",
+  "newDays": 45,
+  "theme": {
+   "primary": "#1F82BF",
+   "accent": "#91C9EB",
+   "bg": "#E5F3FC",
+   "ink": "#0E4A6E",
+   "highlight": "#1F82BF",
+   "light": true
+  },
+  "social": {
+   "youtube": "https://www.youtube.com/@Dr_Ameen_Alshagawi"
+  },
+  "categories": []
+ },
+ "books": [],
+ "videos": []
+}
