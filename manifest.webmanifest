@@ -1,16 +1,16 @@
 {
   "id": "./",
-  "name": "المكتبة الرقمية - د. سعد السبيعي",
-  "short_name": "د. السبيعي",
-  "description": "مكتبة رقمية مجانية: مؤلفات د. سعد بن ضيدان السبيعي، تُقرأ بتقليب الصفحات كالكتاب المطبوع.",
+  "name": "المكتبة الرقمية - د. أمين الشقاوي",
+  "short_name": "د. الشقاوي",
+  "description": "مكتبة رقمية مجانية: المكتبة الرقمية مؤلفات د. أمين الشقاوي، تُقرأ بتقليب الصفحات كالكتاب المطبوع.",
   "lang": "ar",
   "dir": "rtl",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
-  "theme_color": "#1E4E8C",
-  "background_color": "#1E4E8C",
+  "theme_color": "#1F82BF",
+  "background_color": "#1F82BF",
   "categories": [
     "books",
     "education"
