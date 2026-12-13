@@ -91,6 +91,22 @@
    ]
   },
   {
+   "id": "b27",
+   "title": "البركة: كيف يحصل المسلم عليها في ماله ووقته وسائر أموره؟ مع إيراد بعض القصص المعاصرة",
+   "file": "books/book-27.pdf",
+   "cover": "covers/book-27.jpg",
+   "pages": 141,
+   "date": "2026-12-13",
+   "added": "2026-12-13",
+   "category": "الدروس والمواعظ",
+   "crop": [
+    55.0,
+    116.9,
+    562.0,
+    709.7
+   ]
+  },
+  {
    "id": "b17",
    "title": "موسوعة الدرر المنتقاة من الكلمات الملقاة – الأجزاء ١–٣",
    "file": "books/book-17.pdf",
@@ -222,7 +238,7 @@
    "id": "b25",
    "title": "موسوعة الدرر المنتقاة: دروس يومية – الجزء الثالث عشر",
    "file": "books/book-25.pdf",
-   "cover": "covers/book-25.jpg",
+   "cover": "covers/book-25-v2.jpg",
    "pages": 414,
    "date": "2026-12-13",
    "added": "2026-12-13",
@@ -275,7 +291,7 @@
    "id": "b11",
    "title": "كيف تلقي خطبة أو كلمة مؤثرة",
    "file": "books/book-11.pdf",
-   "cover": "covers/book-11.jpg",
+   "cover": "covers/book-11-v2.jpg",
    "pages": 74,
    "date": "2026-12-13",
    "added": "2026-12-13",
@@ -403,7 +419,7 @@
    "id": "b16",
    "title": "حدث غير مجرى التاريخ",
    "file": "books/book-16.pdf",
-   "cover": "covers/book-16.jpg",
+   "cover": "covers/book-16-v2.jpg",
    "pages": 342,
    "date": "2026-12-13",
    "added": "2026-12-13",
