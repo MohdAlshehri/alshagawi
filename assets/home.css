@@ -918,3 +918,20 @@ html{scroll-padding-top:79px}
 }
 /* عرض المجموعة/التصنيف: لوحة الإحصاءات مخفية، فلا نسحب ما بعدها لأعلى (كانت البطاقة تنحشر تحت الشريط العلوي 4 بكسل على الشاشات الواسعة) */
 body.cat-view .stats-wrap{margin-top:0}
+/* ٧ مجموعات فأكثر: عمودان عريضان حتى يبقى اسم المجموعة وعدد الكتب على سطر واحد، والأخيرة الفردية بعرض كامل (مكتبة د. أمين الشقاوي) */
+.colls[data-n="7"],.colls[data-n="8"],.colls[data-n="9"]{grid-template-columns:repeat(2,minmax(0,1fr))}
+.colls[data-n="7"]>*:last-child,.colls[data-n="9"]>*:last-child{grid-column:1/-1}
+@media (max-width:1000px){.colls[data-n="7"],.colls[data-n="8"],.colls[data-n="9"]{grid-template-columns:minmax(0,1fr)}}
+/* شريط التصنيفات: سحب يمين ويسار بالماوس واللمس + أسهم تمرير (مكتبة د. أمين الشقاوي) */
+.cats-wrap{position:relative;flex:1;min-width:0;display:flex}
+.cats-wrap>.cats{flex:1}
+.home .cats-wrap .cats{-webkit-mask-image:none;mask-image:none;scroll-behavior:smooth;cursor:grab;-webkit-user-select:none;user-select:none;touch-action:pan-x pan-y}
+.home .cats-wrap .cats.dragging{cursor:grabbing;scroll-behavior:auto}
+.cats-wrap.fade-l .cats{-webkit-mask-image:linear-gradient(to right,transparent 0,#000 56px);mask-image:linear-gradient(to right,transparent 0,#000 56px)}
+.cats-wrap.fade-r .cats{-webkit-mask-image:linear-gradient(to left,transparent 0,#000 56px);mask-image:linear-gradient(to left,transparent 0,#000 56px)}
+.cats-wrap.fade-l.fade-r .cats{-webkit-mask-image:linear-gradient(to right,transparent 0,#000 56px,#000 calc(100% - 56px),transparent 100%);mask-image:linear-gradient(to right,transparent 0,#000 56px,#000 calc(100% - 56px),transparent 100%)}
+.cat-arr{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:34px;height:34px;border-radius:50%;border:1px solid var(--t-line,rgba(0,0,0,.08));background:var(--t-card,#fff);color:var(--t-primary);display:none;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.12);cursor:pointer;padding:0}
+.cat-arr svg{width:18px;height:18px}
+.cat-arr.l{left:0}.cat-arr.r{right:0}
+.cats-wrap.fade-l .cat-arr.l,.cats-wrap.fade-r .cat-arr.r{display:flex}
+@media (hover:none){.cat-arr{display:none!important}}

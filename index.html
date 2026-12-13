@@ -29,7 +29,7 @@
 <!-- THEME:START (يُولَّد تلقائياً: python3 tools/configure.py) --><style id="lib-theme">:root:root{--t-primary:#1d78b0;--t-primary-rgb:29 120 176;--t-primary-l:#2a80b4;--t-primary-2:#155a84;--t-primary-2-rgb:21 90 132;--t-primary-d:#124d70;--t-primary-d-rgb:18 77 112;--t-primary-dd:#0e3954;--t-primary-dd-rgb:14 57 84;--t-stage:#0b3046;--t-stage-rgb:11 48 70;--t-sheet:#0d3751;--t-zoom:#092638;--t-annbar-rgb:14 60 88;--t-accent:#91c9eb;--t-accent-rgb:145 201 235;--t-accent-2-rgb:145 201 235;--t-accent-m:#7babc8;--t-accent-text:#1a6ea2;--t-bg:#e5f3fc;--t-bg-rgb:229 243 252;--t-bg-2:#d6ebf9;--t-card:#f7fbfe;--t-soft:#daeefa;--t-line:#cae6f7;--t-line-2:#cae2f1;--t-ink:#0c4161;--t-ink-rgb:12 65 97;--t-muted:#4d768f;--t-muted-2:#547c94;--t-on-dark-2:#d6ebf9;--t-on-dark-3:#ddeffa;--t-placeholder:#6e91a7;--t-chip:#dcecf6;--t-chip-h:#d4ebf9;--t-tint:#d6ebf9;--t-tint-2:#e1f1fb;--t-pg:#f1f8fd;--t-pg-2:#ddeffa;--t-pg-ink:#96c1db;--t-fan:#ffffff;--t-line-h:#a6d4ef;--t-line-h2:#b5d6ea;--t-frame:#ffffff;--t-frame-2:#ffffff;--t-frame-h:#ffffff;--t-frame-h2:#eff8fd;--t-dot:#8fb7cf;--t-highlight:#1f82bf;--t-pat:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='160' viewBox='0 0 360 160'%3E%3Cg fill='none' stroke='%231f82bf' stroke-linecap='round' stroke-opacity='.16'%3E%3Cpath stroke-width='1.1' d='M-10 42c40-18 80-18 120 0s80 18 120 0 80-18 140 0'/%3E%3Cpath stroke-width='.8' d='M-10 58c40-14 80-14 120 0s80 14 120 0 80-14 140 0'/%3E%3Cpath stroke-width='.7' d='M30 118c26-10 52-10 78 0s52 10 78 0'/%3E%3Cpath stroke-width='.7' d='M200 132c22-8 44-8 66 0s44 8 66 0'/%3E%3C/g%3E%3C/svg%3E");--t-head:#0e4a6e;--t-hero-bg:radial-gradient(ellipse 55% 70% at 12% 20%,rgb(255 255 255 / .9),transparent 70%),radial-gradient(ellipse 50% 60% at 92% 85%,rgb(145 201 235 / .28),transparent 70%),linear-gradient(180deg,#d8edf9 0%,#ecf6fc 100%);--t-hero-fg:#0e4a6e;--t-hero-title:#0e4a6e;--t-hero-text:#3d6f8d;--t-hero-eyebrow:#1f82bf;--t-hero-box-bg:rgb(255 255 255 / .78);--t-hero-ic:#fff;--t-hero-box-bd:rgb(145 201 235 / .55);--t-hero-num:#1d78b0;--t-hero-glow:rgb(255 255 255 / .7);--t-hero-edge:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 120' preserveAspectRatio='none'%3E%3Cpath fill='%23e5f3fc' fill-opacity='.55' d='M0 70c90-38 170-40 250-14 60-34 150-42 230-6 80-40 190-40 270 4 70-30 160-34 230 0 80-36 190-38 280 2 60-20 120-22 180-4V120H0z'/%3E%3Cpath fill='%23e5f3fc' d='M0 96c110-26 200-24 290-4 90-26 190-26 280 2 100-26 200-24 300 0 90-24 190-24 290 0 90-20 190-22 280-6V120H0z'/%3E%3C/svg%3E");--t-hero-edge-h:64px;--t-shade-rgb:13 54 79;--t-bar-rgb:255 255 255;--t-datebar:#0e4a6e;--t-pat-op:.9;--t-frame-sh:0 0 0 1px rgb(145 201 235 / .45),0 10px 24px -18px rgb(13 54 79 / .45);--t-frame-sh-h:0 0 0 1px rgb(145 201 235 / .9),0 16px 30px -18px rgb(13 54 79 / .5);--t-card-sh:0 10px 30px -24px rgb(13 54 79 / .6);--t-wa:#1d78b0;--t-wa-rgb:29 120 176;--t-live:#91c9eb;--t-live-rgb:145 201 235}</style><!-- THEME:END -->
 <script>try{var _t=localStorage.getItem("lib-theme:"+location.pathname.replace(/[^/]*$/,""));if(_t){var _s=document.getElementById("lib-theme")||document.createElement("style");_s.id="lib-theme";_s.textContent=_t;if(!_s.parentNode)document.head.appendChild(_s)}}catch(e){}</script>
 <link rel="stylesheet" href="assets/style.css?v=46">
-<link rel="stylesheet" href="assets/home.css?v=69">
+<link rel="stylesheet" href="assets/home.css?v=72">
 <link rel="stylesheet" href="assets/fawaid.css?v=7">
 <!-- PWA:START (يُولَّد تلقائياً: python3 tools/pwa.py) -->
 <link rel="manifest" href="manifest.webmanifest">
@@ -393,6 +393,7 @@
   let feat = [...new Set(cats.map((c) => inCat(c).filter((b) => b.cover).sort((x, y) => (+y.pages || 0) - (+x.pages || 0))[0]).filter(Boolean))];
   withCover.slice().sort((x, y) => (+y.pages || 0) - (+x.pages || 0)).forEach((b) => { if (feat.length < 3 && !feat.includes(b)) feat.push(b); });
   feat = feat.slice(0, 3).sort((x, y) => (+x.pages || 0) - (+y.pages || 0)); // الأكبر في المنتصف (آخر عنصر)
+  if (Array.isArray(site.heroBooks) && site.heroBooks.length) { const hb = site.heroBooks.map((id) => books.find((b) => b.id === id && b.cover)).filter(Boolean); if (hb.length) feat = hb.slice(0, 3); } // اختيار يدوي لأغلفة الواجهة (آخر عنصر في المنتصف)
   if (feat.length >= 1) {
     // v41: مع كتابين يقف الغلافان متجاورين، ومع كتاب واحد في المنتصف
     const pos = feat.length === 3 ? ["side r", "side l", "c"] : feat.length === 2 ? ["r", "l"] : ["c"];
@@ -1031,6 +1032,29 @@
     if (Math.abs(scrollY - y) > 2) window.scrollTo({ top: y, behavior: "auto" }); };
   const t0 = Date.now(), iv = setInterval(() => { go(); if (stop || Date.now() - t0 > 5000) clearInterval(iv); }, 120);
   addEventListener("load", () => { go(); setTimeout(go, 300); });
+})();
+</script>
+<script>
+/* شريط التصنيفات: سحب أفقي بالماوس + أسهم + إظهار التصنيف المختار (مكتبة د. أمين الشقاوي) */
+(function(){
+  const nav=document.getElementById("cats"); if(!nav) return;
+  const wrap=document.createElement("div"); wrap.className="cats-wrap"; nav.parentNode.insertBefore(wrap,nav); wrap.appendChild(nav);
+  const mk=(c,d)=>{const b=document.createElement("button");b.type="button";b.className="cat-arr "+c;b.setAttribute("aria-label",c==="l"?"تمرير لليسار":"تمرير لليمين");
+    b.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="'+(c==="l"?"M9 18l6-6-6-6":"M15 18l-6-6 6-6")+'"/></svg>';
+    b.onclick=()=>nav.scrollBy({left:d*Math.max(160,nav.clientWidth*0.7),behavior:"smooth"});wrap.appendChild(b);};
+  mk("l",-1); mk("r",1);
+  const upd=()=>{const max=nav.scrollWidth-nav.clientWidth, x=nav.scrollLeft; // RTL: 0 عند اليمين وسالب نحو اليسار
+    const fromRight=Math.abs(x)<=2?0:Math.abs(x), canL = max>2 && (fromRight < max-2), canR = fromRight>2;
+    wrap.classList.toggle("fade-l",canL); wrap.classList.toggle("fade-r",canR);};
+  nav.addEventListener("scroll",upd,{passive:true}); addEventListener("resize",upd);
+  new MutationObserver((ms)=>{upd(); if(down||!ms.some(m=>m.target!==nav&&m.type==="attributes"))return; const a=nav.querySelector('[aria-pressed="true"],.on,.active'); if(a&&a.scrollIntoView) a.scrollIntoView({block:"nearest",inline:"nearest",behavior:"smooth"});}).observe(nav,{childList:true,subtree:true,attributes:true,attributeFilter:["class","aria-pressed","hidden"]});
+  let down=false,sx=0,sl=0,moved=false;
+  nav.addEventListener("pointerdown",e=>{if(e.pointerType!=="mouse"||e.button!==0)return;down=true;moved=false;sx=e.clientX;sl=nav.scrollLeft;});
+  addEventListener("pointermove",e=>{if(!down)return;const dx=e.clientX-sx;if(Math.abs(dx)>4){moved=true;nav.classList.add("dragging");}if(moved)nav.scrollLeft=sl-dx;});
+  addEventListener("pointerup",()=>{if(!down)return;down=false;setTimeout(()=>nav.classList.remove("dragging"),0);});
+  nav.addEventListener("click",e=>{if(moved){e.preventDefault();e.stopPropagation();moved=false;}},true);
+  nav.addEventListener("wheel",e=>{if(Math.abs(e.deltaY)>Math.abs(e.deltaX)&&nav.scrollWidth>nav.clientWidth&&e.shiftKey){nav.scrollLeft-=e.deltaY;e.preventDefault();}},{passive:false});
+  setTimeout(upd,300); setTimeout(upd,1500);
 })();
 </script>
 </body>
